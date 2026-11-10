@@ -13,6 +13,7 @@ I'm using this repository to practise programming fundamentals, organise my cour
 - Prime number checking
 - Arrays and matrices
 - Functions
+- Jump Statements
 
 📁 Repository Structure
 
@@ -22,6 +23,7 @@ I'm using this repository to practise programming fundamentals, organise my cour
 - "04_Patterns" — Pattern printing
 - "05_Arrays_and_Matrices" — Arrays and matrices
 - "06_Functions" - Functions
+- "07_Jump_Statements" - Break and Continue
 
 🛠️ Language
 
