@@ -14,6 +14,8 @@ I'm using this repository to practise programming fundamentals, organise my cour
 - Arrays and matrices
 - Functions
 - Jump Statements
+- String basic functions
+- Structure
 
 📁 Repository Structure
 
@@ -24,6 +26,8 @@ I'm using this repository to practise programming fundamentals, organise my cour
 - "05_Arrays_and_Matrices" — Arrays and matrices
 - "06_Functions" - Functions
 - "07_Jump_Statements" - Break and Continue
+- "08_Strings" - Basic functions of string
+- "09_Structure" - Structures in C
 
 🛠️ Language
 
